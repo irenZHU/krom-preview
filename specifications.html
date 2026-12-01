@@ -1,0 +1,25 @@
+<section class="equipment-details" id="specs" aria-labelledby="equipment-details-title">
+  <header class="equipment-details-heading">
+    <h2 id="equipment-details-title">Параметры для вашего производства</h2>
+  </header>
+  <div class="equipment-details-toolbar">
+  <div class="equipment-details-tabs" role="tablist" aria-label="Информация о станке">
+    <button type="button" role="tab" id="details-tab-specifications" aria-controls="details-specifications" aria-selected="true" tabindex="0" data-details-tab="0">Характеристики</button>
+    <button type="button" role="tab" id="details-tab-description" aria-controls="details-description" aria-selected="false" tabindex="-1" data-details-tab="1">Описание модели</button>
+  </div>
+  <a class="equipment-specifications-download" href="assets/automat-max/specifications.csv" download="AUTOMAT-2.0-MAX-характеристики.csv" aria-label="Скачать характеристики"><span>Скачать характеристики</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+  </div>
+  <div class="equipment-details-panels">
+  <div id="details-description" class="equipment-details-panel" role="tabpanel" aria-labelledby="details-tab-description" tabindex="0" hidden inert>
+    <div class="equipment-description">
+      <div class="equipment-description-copy"><h3>{{DESCRIPTION_TITLE}}</h3>{{PARAGRAPHS}}<a class="button product-proposal equipment-description-proposal" href="mailto:sales@krom-stanki.ru?subject=КП%20на%20AUTOMAT%202.0%20MAX">Получить КП на эту модель</a></div>
+      <aside class="equipment-use-cases" aria-labelledby="equipment-use-cases-title"><h3 id="equipment-use-cases-title">За счёт чего получается результат</h3><ol role="list">{{USE_CASES}}</ol></aside>
+    </div>
+  </div>
+  <div id="details-specifications" class="equipment-details-panel" role="tabpanel" aria-labelledby="details-tab-specifications" tabindex="0">
+    <header class="equipment-specifications-heading"><h3>Параметры AUTOMAT 2.0 MAX</h3><dl class="equipment-specifications-notes" hidden>{{NOTES}}</dl></header>
+    <dl class="equipment-specifications-list" id="equipment-specifications-list">{{SPECIFICATIONS}}</dl>
+    <button class="equipment-specifications-more" type="button" aria-expanded="false" aria-controls="equipment-specifications-list"><span>показать ещё</span><img src="assets/home-catalog/icon-arrow-right.svg" alt="" width="13" height="12"></button>
+  </div>
+  </div>
+</section>

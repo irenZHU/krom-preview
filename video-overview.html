@@ -1,0 +1,20 @@
+<section class="equipment-video" id="material-panel" aria-labelledby="equipment-video-title">
+  <div class="equipment-video-heading"><h2 id="equipment-video-title">Видеообзор</h2></div>
+  <div class="equipment-video-tabs" role="tablist" aria-label="Темы видеообзора">{{VIDEO_TABS}}</div>
+  <div class="equipment-video-card">
+    <div class="equipment-video-copy">
+      <p class="equipment-video-eyebrow">{{VIDEO_LABEL}}</p>
+      <h3>{{VIDEO_TITLE}}</h3>
+      <p class="equipment-video-description">{{VIDEO_DESCRIPTION}}</p>
+      <ul class="equipment-video-points">{{VIDEO_POINTS}}</ul>
+      <div class="equipment-video-controls" aria-label="Переключение тем видеообзора"><button type="button" class="gallery-step gallery-step-prev" data-video-step="-1" aria-label="Предыдущая тема">{{ARROW}}</button><button type="button" class="gallery-step" data-video-step="1" aria-label="Следующая тема">{{ARROW}}</button></div>
+    </div>
+    <div id="equipment-video-panel" role="tabpanel" aria-labelledby="video-platform-0">
+      <div class="equipment-video-player">
+        {{VIDEO_MEDIA}}
+        <button type="button" class="equipment-video-play" aria-label="Воспроизвести видео"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" id="video-platform-data">{{VIDEO_DATA}}</script>
+</section>
